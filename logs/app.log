@@ -1,0 +1,35 @@
+2025-10-28 21:25:21 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 21:25:21 - INFO - [Income Data - EDA] - Starting EDA reports. DataFrame shape: (32561, 15)
+2025-10-28 21:26:03 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 21:26:03 - INFO - [Income Data - EDA] - Starting EDA reports. DataFrame shape: (32561, 15)
+2025-10-28 21:27:04 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 21:27:05 - INFO - [Income Data - EDA] - Starting EDA reports. DataFrame shape: (32561, 15)
+2025-10-28 21:27:29 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 21:27:29 - INFO - [Income Data - EDA] - Starting EDA reports. DataFrame shape: (32561, 15)
+2025-10-28 21:27:45 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 21:27:45 - INFO - [Income Data - EDA] - Starting EDA reports. DataFrame shape: (32561, 15)
+2025-10-28 21:28:28 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 21:28:28 - INFO - [Income Data - EDA] - Starting EDA reports. DataFrame shape: (48842, 15)
+2025-10-28 21:29:35 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 21:29:54 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 21:29:54 - INFO - [Income Data - EDA] - Starting EDA reports. DataFrame shape: (48842, 15)
+2025-10-28 21:29:59 - INFO - [Income Data - EDA] - Sweetviz report → /home/nawho/code/ifts/svm_income/eda/sweetviz.html
+2025-10-28 21:29:59 - INFO - [Income Data - EDA] - EDA reports generated.
+2025-10-28 21:35:10 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 21:35:10 - INFO - [Income Data - EDA] - Starting EDA reports. DataFrame shape: (48842, 15)
+2025-10-28 21:35:10 - INFO - [Income Data - EDA] - Interactive correlation matrix → /home/nawho/code/ifts/svm_income/eda/correlation_matrix.html
+2025-10-28 21:35:20 - INFO - [Income Data - EDA] - Static PNG saved → /home/nawho/code/ifts/svm_income/eda/correlation_matrix.png
+2025-10-28 21:35:20 - INFO - [Income Data - EDA] - EDA reports generated.
+2025-10-28 21:51:52 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 21:52:12 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 21:52:20 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 21:54:45 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 21:57:55 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 22:00:37 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 22:00:54 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 22:01:25 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 22:01:43 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 22:03:10 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 22:03:22 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 22:17:08 - DEBUG - Initial log file size: 0.0 MB
+2025-10-28 22:17:21 - DEBUG - Initial log file size: 0.0 MB

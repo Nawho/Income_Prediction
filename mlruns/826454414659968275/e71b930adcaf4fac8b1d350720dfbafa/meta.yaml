@@ -1,0 +1,14 @@
+artifact_uri: file:///home/nawho/code/ifts/svm_income/mlruns/826454414659968275/e71b930adcaf4fac8b1d350720dfbafa/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '826454414659968275'
+lifecycle_stage: active
+run_id: e71b930adcaf4fac8b1d350720dfbafa
+run_name: RBF_SVM_halving
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761700642399
+status: 1
+tags: []
+user_id: nawho

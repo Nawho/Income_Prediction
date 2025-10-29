@@ -5,8 +5,10 @@ from pathlib import Path
 
 RAW_DIR = paths.data_raw
 PROCESSED_DIR = paths.data_processed
-OUT_TRAIN = PROCESSED_DIR / "adult_income_data.csv"
-OUT_TEST  = PROCESSED_DIR / "adult_income_data_test.csv"
+#OUT_TRAIN = PROCESSED_DIR / "adult_income_data.csv"
+#OUT_TEST  = PROCESSED_DIR / "adult_income_data_test.csv"
+
+OUT_MERGED = PROCESSED_DIR / "adult_income_data_merged.csv"
 
 names_file = RAW_DIR / "adult.names"
 
@@ -21,5 +23,7 @@ def process_data():
     df_train[obj_cols] = df_train[obj_cols].apply(lambda x: x.str.strip())
     df_test[obj_cols] = df_test[obj_cols].apply(lambda x: x.str.strip())
 
-    df_train.to_csv(OUT_TRAIN, index=False)
-    df_test.to_csv(OUT_TEST, index=False)
+    df_merged = pd.concat([df_train, df_test], ignore_index=True)
+    #income (string)  <=50K = 0, >50K = 1
+    df_merged["income"] = df_merged["income"].apply(lambda x: 1 if x == "<=50K" else 0)
+    df_merged.to_csv(OUT_MERGED, index=False)

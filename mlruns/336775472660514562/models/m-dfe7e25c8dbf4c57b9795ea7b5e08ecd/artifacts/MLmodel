@@ -1,0 +1,41 @@
+artifact_path: file:///home/nawho/code/ifts/svm_income/mlruns/336775472660514562/models/m-dfe7e25c8dbf4c57b9795ea7b5e08ecd/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.13
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+is_signature_from_type_hint: false
+mlflow_version: 3.5.1
+model_id: m-dfe7e25c8dbf4c57b9795ea7b5e08ecd
+model_size_bytes: 9482
+model_uuid: m-dfe7e25c8dbf4c57b9795ea7b5e08ecd
+prompts: null
+run_id: 596daa48c6764132ab3deb1512b9efae
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "age", "required": true}, {"type": "string",
+    "name": "workclass", "required": true}, {"type": "long", "name": "education_num",
+    "required": true}, {"type": "string", "name": "marital_status", "required": true},
+    {"type": "string", "name": "occupation", "required": true}, {"type": "string",
+    "name": "relationship", "required": true}, {"type": "string", "name": "race",
+    "required": true}, {"type": "string", "name": "sex", "required": true}, {"type":
+    "long", "name": "capital_gain", "required": true}, {"type": "long", "name": "capital_loss",
+    "required": true}, {"type": "long", "name": "hours_per_week", "required": true},
+    {"type": "string", "name": "native_country", "required": true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-10-29 01:03:27.858008'

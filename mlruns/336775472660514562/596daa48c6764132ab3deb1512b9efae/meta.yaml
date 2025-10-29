@@ -1,0 +1,14 @@
+artifact_uri: file:///home/nawho/code/ifts/svm_income/mlruns/336775472660514562/596daa48c6764132ab3deb1512b9efae/artifacts
+end_time: 1761699809885
+entry_point_name: ''
+experiment_id: '336775472660514562'
+lifecycle_stage: active
+run_id: 596daa48c6764132ab3deb1512b9efae
+run_name: LinearSVC+Calibrated_binary
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761699802705
+status: 3
+tags: []
+user_id: nawho

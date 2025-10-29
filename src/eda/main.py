@@ -23,11 +23,11 @@ logger = Logger("Income Data - EDA")
 
 def generate_sweetviz_report(df: pd.DataFrame):
     out = paths.eda / "sweetviz.html"
-    r = sv.analyze(source=df, target_feat="college_gpa")
+    r = sv.analyze(source=df, target_feat="income")
     r.show_html(str(out), open_browser=False)
     logger.info(f"Sweetviz report → {out}")
     # open it yourself if you want:
-    # webbrowser.open(out.as_uri())
+    webbrowser.open(out.as_uri())
 
 
 def generate_autoviz_report(df: pd.DataFrame):
@@ -38,7 +38,7 @@ def generate_autoviz_report(df: pd.DataFrame):
     _ = AV.AutoViz(
         filename=None,  # not a path → we pass dfte instead
         dfte=df,
-        depVar="college_gpa",
+        depVar="income",
         verbose=1,
         chart_format="svg",  # files saved into out_dir
         save_plot_dir=str(out_dir),
@@ -116,9 +116,9 @@ def corr_heatmap_interactive(
 def run_eda(df: pd.DataFrame):
     
     logger.info(f"Starting EDA reports. DataFrame shape: {df.shape}")
-    generate_sweetviz_report(df)
-    generate_autoviz_report(df)
-    generate_dtale_report(df)
-    #corr_heatmap_interactive(df, method="pearson", triangle="upper", annotate=True)
+    #generate_sweetviz_report(df)
+    #generate_autoviz_report(df)
+    #generate_dtale_report(df)
+    corr_heatmap_interactive(df, method="pearson", triangle="upper", annotate=True)
 
     logger.info("EDA reports generated.")

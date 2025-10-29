@@ -1,0 +1,10 @@
+artifact_location: file:///home/nawho/code/ifts/svm_income/mlruns/336775472660514562/models/m-dfe7e25c8dbf4c57b9795ea7b5e08ecd/artifacts
+creation_timestamp: 1761699807843
+experiment_id: '336775472660514562'
+last_updated_timestamp: 1761699809882
+model_id: m-dfe7e25c8dbf4c57b9795ea7b5e08ecd
+model_type: null
+name: model
+source_run_id: 596daa48c6764132ab3deb1512b9efae
+status: 2
+status_message: null

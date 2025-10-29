@@ -1,0 +1,1 @@
+LinearSVC(loss='hinge', random_state=42)

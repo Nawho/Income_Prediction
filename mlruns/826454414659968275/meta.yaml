@@ -1,0 +1,6 @@
+artifact_location: file:///home/nawho/code/ifts/svm_income/mlruns/826454414659968275
+creation_time: 1761700642260
+experiment_id: '826454414659968275'
+last_update_time: 1761700642260
+lifecycle_stage: active
+name: adult-income-rbf-svm

@@ -1,0 +1,15 @@
+digest: 658f8a5f
+name: dataset
+profile: '{"num_rows": 5, "num_elements": 60}'
+schema: '{"mlflow_colspec": [{"type": "long", "name": "age", "required": true}, {"type":
+  "string", "name": "workclass", "required": true}, {"type": "long", "name": "education_num",
+  "required": true}, {"type": "string", "name": "marital_status", "required": true},
+  {"type": "string", "name": "occupation", "required": true}, {"type": "string", "name":
+  "relationship", "required": true}, {"type": "string", "name": "race", "required":
+  true}, {"type": "string", "name": "sex", "required": true}, {"type": "long", "name":
+  "capital_gain", "required": true}, {"type": "long", "name": "capital_loss", "required":
+  true}, {"type": "long", "name": "hours_per_week", "required": true}, {"type": "string",
+  "name": "native_country", "required": true}]}'
+source: '{"tags": {"mlflow.user": "nawho", "mlflow.source.name": "main.py", "mlflow.source.type":
+  "LOCAL", "mlflow.source.git.commit": "940ddd31c1cfa5dda192ebbef013b6835fc98470"}}'
+source_type: code
